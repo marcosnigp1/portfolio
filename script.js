@@ -7,13 +7,18 @@ const closeButton = detail.querySelector(".project-detail-close");
 const projects = document.querySelectorAll("[data-project]");
 const toolFilter = document.querySelector("#tools");
 const detailTools = detail.querySelector(".project-detail-tools");
+const imageViewer = document.querySelector(".image-viewer");
+const viewerImage = imageViewer.querySelector("img");
+imageViewer.querySelector("button").addEventListener("click", () => imageViewer.close());
 let lastProject;
+let videoResetTimer;
 
 function closeDetail() {
   detail.classList.remove("is-open");
   detail.setAttribute("aria-hidden", "true");
   document.body.classList.remove("detail-open");
-  detailVideo.src = "";
+  clearTimeout(videoResetTimer);
+  videoResetTimer = setTimeout(() => { detailVideo.src = ""; }, 350);
   if (lastProject) lastProject.focus();
 }
 
@@ -35,6 +40,7 @@ toolFilter.addEventListener("change", () => {
 
 projects.forEach((project) => {
   project.addEventListener("click", () => {
+    clearTimeout(videoResetTimer);
     lastProject = project;
     detail.scrollTop = 0;
     const image = project.querySelector("img");
@@ -49,7 +55,17 @@ projects.forEach((project) => {
       img.src = src;
       img.alt = `Placeholder image ${imageIndex + 1} for ${project.dataset.title}`;
       img.style.setProperty("--reveal-order", imageIndex + 1);
-      gallery.append(img);
+      const imageButton = document.createElement("button");
+      imageButton.type = "button";
+      imageButton.className = "gallery-image-button";
+      imageButton.setAttribute("aria-label", `View full size: ${img.alt}`);
+      imageButton.addEventListener("click", () => {
+        viewerImage.src = img.src;
+        viewerImage.alt = img.alt;
+        imageViewer.showModal();
+      });
+      imageButton.append(img);
+      gallery.append(imageButton);
     });
     gallery.hidden = false;
     detailTitle.textContent = project.dataset.title;
@@ -66,5 +82,5 @@ projects.forEach((project) => {
 
 closeButton.addEventListener("click", closeDetail);
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && detail.classList.contains("is-open")) closeDetail();
+  if (event.key === "Escape" && !imageViewer.open && detail.classList.contains("is-open")) closeDetail();
 });
