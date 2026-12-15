@@ -36,6 +36,7 @@ toolFilter.addEventListener("change", () => {
 projects.forEach((project) => {
   project.addEventListener("click", () => {
     lastProject = project;
+    detail.scrollTop = 0;
     const image = project.querySelector("img");
     const videoUrl = project.dataset.video;
     detailVideo.hidden = !videoUrl;
@@ -58,6 +59,7 @@ projects.forEach((project) => {
     void detail.offsetWidth;
     detail.classList.add("is-open", "reveal-content");
     detail.setAttribute("aria-hidden", "false");
+    detail.scrollTop = 0;
     if (window.matchMedia("(max-width: 768px)").matches) document.body.classList.add("detail-open");
   });
 });
