@@ -11,6 +11,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <script src="transitions.js" defer></script>
     <script src="script.js" defer></script>
   </head>
 
@@ -18,122 +19,117 @@
     <!-- Title section / Header -->
     <header class="header">
       <div class="header-title">
-        <h1>Marcos Hernandez</h1>
+        <h1><a href="index.html">Marcos Hernandez</a></h1>
         <p>Creative technologist</p>
       </div>
-
-      <details class="nav-menu">
-        <summary aria-label="Open navigation">
-          <span></span>
-          <span></span>
-          <span></span>
-        </summary>
-        <nav aria-label="Main navigation">
-          <a href="capstone.html">Capstone Project</a>
-          <a href="about.html">About Me</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-      </details>
     </header>
 
     <div id="general-container" class="general-container">
       <!-- Side bar -->
-      <div class="sidebar">
-        <ul>
-          <li><a href="capstone.html">Capstone Project</a></li>
-          <li><a href="about.html">About Me</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-
-        <div class="year-filter" aria-label="Filter projects by year">
-          <label for="year">Year</label>
-          <select id="year" name="year">
-            <option value="">All years</option>
-            <option value="2026">2026</option>
-            <option value="2025">2025</option>
-            <option value="2024">2024</option>
-          </select>
-        </div>
-      </div>
+      <div class="sidebar"><nav aria-label="Main navigation"><ul>
+<li><a href="index.html" aria-current="page">Projects</a></li>
+<li><a href="about.html">About Me</a></li>
+<li><a href="capstone.html">Capstone</a></li>
+<li><a href="research.html">Research</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav><div class="tools-filter"><label for="tools">Tools used</label><select id="tools" name="tools"><option value="">All tools</option></select></div></div>
       <!-- Main content -->
       <div class="content-container">
         <button
           class="item"
           type="button"
           data-project
-          data-title="First project"
-          data-description="The first project explores interactive media and visual storytelling."
+          data-video="https://www.youtube.com/embed/8vAh-rvm1LI"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 1"
+          data-description="Project description coming soon."
         >
-          <img src="media/placeholder.png" alt="Placeholder project image" />
-          <p>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. lorem ipsum
-            dolor sit amet, consectetur adipiscing elit.
-          </p>
+          <img src="https://i.ytimg.com/vi/8vAh-rvm1LI/hqdefault.jpg" alt="Thumbnail for video project 1" loading="lazy" />
+          <p>Video project 1</p>
         </button>
         <button
           class="item"
           type="button"
           data-project
-          data-title="Second project"
-          data-description="The second project presents a selected experiment or completed design."
+          data-video="https://www.youtube.com/embed/GdBXymB6ldg?start=19"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 2"
+          data-description="Project description coming soon."
         >
-          <img src="media/placeholder2.png" alt="Placeholder project image 2" />
-          <p>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. lorem ipsum
-            dolor sit amet, consectetur adipiscing elit.
-          </p>
+          <img src="https://i.ytimg.com/vi/GdBXymB6ldg/hqdefault.jpg" alt="Thumbnail for video project 2" loading="lazy" />
+          <p>Video project 2</p>
         </button>
         <button
           class="item"
           type="button"
           data-project
-          data-title="Third project"
-          data-description="The third project focuses on visual systems and digital experiences."
+          data-video="https://www.youtube.com/embed/6aEAaTiBg38?start=248"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 3"
+          data-description="Project description coming soon."
         >
-          <img src="media/placeholder3.png" alt="Placeholder project image 3" />
-          <p>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. lorem ipsum
-            dolor sit amet, consectetur adipiscing elit.
-          </p>
+          <img src="https://i.ytimg.com/vi/6aEAaTiBg38/hqdefault.jpg" alt="Thumbnail for video project 3" loading="lazy" />
+          <p>Video project 3</p>
         </button>
         <button
           class="item"
           type="button"
           data-project
-          data-title="Fourth project"
-          data-description="The fourth project documents a process from concept through final output."
+          data-video="https://www.youtube.com/embed/zXRutBtvNIk"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 4"
+          data-description="Project description coming soon."
         >
-          <img src="media/placeholder2.png" alt="Placeholder project image 2" />
-          <p>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. lorem ipsum
-            dolor sit amet, consectetur adipiscing elit.
-          </p>
+          <img src="https://i.ytimg.com/vi/zXRutBtvNIk/hqdefault.jpg" alt="Thumbnail for video project 4" loading="lazy" />
+          <p>Video project 4</p>
         </button>
         <button
           class="item"
           type="button"
           data-project
-          data-title="Fifth project"
-          data-description="The fifth project combines technology, form, and user interaction."
+          data-video="https://www.youtube.com/embed/jIwoFDffO3c"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 5"
+          data-description="Project description coming soon."
         >
-          <img src="media/placeholder3.png" alt="Placeholder project image 3" />
-          <p>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. lorem ipsum
-            dolor sit amet, consectetur adipiscing elit.
-          </p>
+          <img src="https://i.ytimg.com/vi/jIwoFDffO3c/hqdefault.jpg" alt="Thumbnail for video project 5" loading="lazy" />
+          <p>Video project 5</p>
         </button>
         <button
           class="item"
           type="button"
           data-project
-          data-title="Sixth project"
-          data-description="The sixth project is a creative study presented as an expanded portfolio item."
+          data-video="https://www.youtube.com/embed/Hb5dR0pUivo"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 6"
+          data-description="Project description coming soon."
         >
-          <img src="media/placeholder.png" alt="Placeholder project image" />
-          <p>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. lorem ipsum
-            dolor sit amet, consectetur adipiscing elit.
-          </p>
+          <img src="https://i.ytimg.com/vi/Hb5dR0pUivo/hqdefault.jpg" alt="Thumbnail for video project 6" loading="lazy" />
+          <p>Video project 6</p>
+        </button>
+        <button
+          class="item"
+          type="button"
+          data-project
+          data-video="https://www.youtube.com/embed/U41faBcrEeQ"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 7"
+          data-description="Project description coming soon."
+        >
+          <img src="https://i.ytimg.com/vi/U41faBcrEeQ/hqdefault.jpg" alt="Thumbnail for video project 7" loading="lazy" />
+          <p>Video project 7</p>
+        </button>
+        <button
+          class="item"
+          type="button"
+          data-project
+          data-video="https://www.youtube.com/embed/MYNJTx5yTjc?start=23"
+          data-images="media/placeholder.png, media/placeholder2.png, media/placeholder3.png"
+          data-title="Video project 8"
+          data-description="Project description coming soon."
+        >
+          <img src="https://i.ytimg.com/vi/MYNJTx5yTjc/hqdefault.jpg" alt="Thumbnail for video project 8" loading="lazy" />
+          <p>Video project 8</p>
         </button>
       </div>
 
@@ -141,13 +137,13 @@
         <button
           class="project-detail-close"
           type="button"
-          aria-label="Close project"
+          aria-label="Remove project selection"
         >
-          &times;
+          Remove selection
         </button>
         <iframe
           class="project-detail-video"
-          src="https://www.youtube.com/embed/jIwoFDffO3c?si=ijTq3_9Y1yb3WNML"
+
           title="YouTube video player"
           frameborder="0"
           allow="
@@ -163,9 +159,10 @@
           allowfullscreen
           hidden
         ></iframe>
-        <img src="media/placeholder.png" alt="" hidden />
+        <div class="project-detail-gallery" hidden></div>
         <h2 class="project-detail-title"></h2>
         <p class="project-detail-description"></p>
+        <p class="project-detail-tools"></p>
       </aside>
     </div>
   </body>
